@@ -3,11 +3,11 @@ import { ArrowLeft, MessageCircle } from 'lucide-react';
 
 const Support = ({ onBack }: { onBack: () => void }) => {
   const handleWhatsAppChat = () => {
-    window.open('https://chat.whatsapp.com/G1pvMVFgH6M9MjMfAmSbHv', '_blank');
+    window.open('https://chat.whatsapp.com/G1FgH6M9MjMfAmSbHv', '_blank');
   };
 
   const handleLiveChat = () => {
-    window.open('https://t.me/flamboyant1111', '_blank');
+    window.open('https://t.me/flamboya', '_blank');
   };
 
   return (
